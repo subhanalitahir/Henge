@@ -14,6 +14,8 @@ import json
 import os
 import urllib.request
 
+import utils.transport
+import utils.session
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "repo.json")
 RAW = "https://raw.githubusercontent.com/Leviidev/Henge/main"
